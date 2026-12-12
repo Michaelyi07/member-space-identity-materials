@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="206.0mm" height="86.0mm" viewBox="-3.0 -3.0 206.0 86.0" font-family="Noto Sans SC">
 <rect x="-3.0" y="-3.0" width="206.0" height="86.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<rect x="5" y="5" width="190.0" height="70.0" rx="1.5" fill="none" stroke="#C7CAD0" stroke-width="0.5"/>
 <circle cx="36" cy="30" r="12" fill="none" stroke="#C7CAD0" stroke-width="0.5" stroke-dasharray="4,3"/>
 <text x="36" y="29.525" font-size="2.469" font-weight="400" fill="#C7CAD0" text-anchor="middle">LOGO占位</text>
 <text x="110" y="39.521" font-size="9.172" font-weight="700" fill="#1F2A44" text-anchor="middle">{{company_name}}</text>

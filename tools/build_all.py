@@ -203,6 +203,7 @@ def nameplate_elements(face: str, company: str | None = None):
     """三角桌牌每面 200×80。face='A'|'B'（双面同版）；company=None → 模板占位。"""
     els = []
     els.append(el_rect(-C.OTHER_BLEED, -C.OTHER_BLEED, C.NAMEPLATE_W + 2 * C.OTHER_BLEED, C.NAMEPLATE_H + 2 * C.OTHER_BLEED, fill="paper"))
+    els.append(el_rect(5, 5, C.NAMEPLATE_W - 10, C.NAMEPLATE_H - 10, fill=None, stroke="navy_t25", sw=0.5, r=1.5))
     # logo 占位（圆）
     els.append(el_circle(36, 30, 12, fill=None, stroke="navy_t25", sw=0.5, dash="4,3"))
     els.append(el_text(36, 27.5, "LOGO占位", size=7, weight=400, color="navy_t25", align="c"))
@@ -218,13 +219,15 @@ def plaque_elements(company: str | None = None):
     """企业铭牌 300×100。company=None → 模板占位。"""
     els = []
     els.append(el_rect(-C.OTHER_BLEED, -C.OTHER_BLEED, C.PLAQUE_W + 2 * C.OTHER_BLEED, C.PLAQUE_H + 2 * C.OTHER_BLEED, fill="paper"))
+    els.append(el_rect(6, 6, C.PLAQUE_W - 12, C.PLAQUE_H - 12, fill=None, stroke="navy_t25", sw=0.5, r=1.5))
+    els.append(el_rect(6, 6, C.PLAQUE_W - 12, 10, fill="navy"))
+    els.append(el_text(C.PLAQUE_W - 14, 8.2, C.LABEL, size=6.5, weight=500, color="paper", align="r"))
     els.append(el_circle(40, 42, 14, fill=None, stroke="navy_t25", sw=0.5, dash="4,3"))
     els.append(el_text(40, 39, "LOGO占位", size=7.5, weight=400, color="navy_t25", align="c"))
     name = company if company else "{{company_name}}"
     size = fit_name_size(name, 214.0, base_pt=30.0) if company else 30.0
     els.append(el_text(68, 38, name, size=size, weight=700, color="navy", align="l"))
     els.append(el_rect(68, 60, 124, 1.2, fill="accent"))
-    els.append(el_text(C.PLAQUE_W - 14, 86, C.LABEL, size=8, weight=500, color="navy_t25", align="r"))
     return els
 
 # ================================================================ SVG emitter（可编辑矢量源，活字）
