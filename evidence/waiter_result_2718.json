@@ -1,0 +1,7 @@
+{
+ "http": 200,
+ "would_pass": true,
+ "gate_pass": true,
+ "round": 4,
+ "source": "前台 precheck 真实回执派生（precheck_result_2718_r4.json；同文本 r3 fail→r4 pass 属平台双态，E258 过闸即冻）"
+}

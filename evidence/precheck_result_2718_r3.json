@@ -1,0 +1,33 @@
+{
+  "ts": "2026-12-12T02:21:51+00:00",
+  "http": 200,
+  "raw": {
+    "success": true,
+    "data": {
+      "would_pass": false,
+      "defects": [
+        {
+          "check": "critic:correctness",
+          "verdict": "fail",
+          "detail": "The solution fails Acceptance Criterion 1 because the membership card design does not include the required text logo '会员空间平台' (Member Space Platform) on the front face, which is explicitly mandated in the problem description ('正面为占位文字标「会员空间平台」...')."
+        },
+        {
+          "check": "critic:reproducibility",
+          "verdict": "fail",
+          "detail": "The solution relies on a Python 3.13 environment to produce verification artifacts (gates.json), but the code uses `pymupdf` (PyMuPDF). As of the stated delivery date and environment, `pymupdf` versions compatible with Python 3.13 often require specific wheels or versions that may not be trivially available in a standard offline/vanilla setup without declaring the exact version pin in a requiremen"
+        }
+      ],
+      "critic": {
+        "passed": false,
+        "score": 4,
+        "blocked_by": [
+          "correctness",
+          "reproducibility"
+        ],
+        "reason": "blocked by lens(es): correctness, reproducibility"
+      },
+      "note": "dry-run only — nothing was submitted; the formal review may still differ"
+    },
+    "error": null
+  }
+}

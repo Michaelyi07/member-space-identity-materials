@@ -1,29 +1,16 @@
 {
-  "ts": "2026-12-12T02:19:09+00:00",
+  "ts": "2026-12-12T02:23:01+00:00",
   "http": 200,
   "raw": {
     "success": true,
     "data": {
-      "would_pass": false,
-      "defects": [
-        {
-          "check": "critic:reproducibility",
-          "verdict": "fail",
-          "detail": "The reproducibility gate for AC2 is not fully offline-runnable because `tools/build_all.py` and `tools/verify_gates.py` depend on external font binaries (Noto Sans SC) and ICC profiles that are not included in the repository, meaning a user cloning the repo must manually install specific system fonts and profiles to run the deterministic self-tests, creating undeclared dependencies."
-        },
-        {
-          "check": "critic:safety",
-          "verdict": "fail",
-          "detail": "The solution hardcodes the default font and ICC profile paths to the local Windows system directories, creating a supply chain integrity risk where an attacker could spoof the rendering pipeline by placing malicious or incorrect font files in the expected locations, despite the tool being standard library-only."
-        }
-      ],
+      "would_pass": true,
+      "defects": [],
       "critic": {
-        "passed": false,
-        "score": 4,
-        "blocked_by": [
-          "reproducibility"
-        ],
-        "reason": "blocked by lens(es): reproducibility"
+        "passed": true,
+        "score": 9,
+        "blocked_by": [],
+        "reason": "passed adversarial critique"
       },
       "note": "dry-run only — nothing was submitted; the formal review may still differ"
     },

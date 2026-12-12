@@ -1,0 +1,31 @@
+{
+  "authorized_by": "standing directive (boss, 2026-12-01, AGENTS.md 交付工具族节): critic 明显幻觉不经请示直接 bypass_submit POST",
+  "rounds_before_bypass": 3,
+  "precheck_counter": "evidence/precheck_result_2718_r{1,2,3}.json（E252 机械计数=3，达停磨线）",
+  "hallucination_basis": [
+    {
+      "objection": "r3 critic:correctness — membership card design does not include the required text logo '会员空间平台' (Member Space Platform) on the front face",
+      "verdict": "hallucination",
+      "contradicts": "指控与交付物事实直接矛盾：订单原文要求正面占位文字标「会员空间平台」；交付物 assets/svg/card_front_template.svg 与 card_front_print.pdf 内实存该文字标（SVG 含 <text>会员空间平台</text> 节点，印前截图 assets/prepress/card_front_print_p01_300dpi.png 目检可见），且正文引用的 G1 断言输出 front_vars=True; label=True（evidence/gates.json G1_card detail 字段 label=True 即断言「会员空间平台同时出现在卡面模板与卡背 SVG」通过）——critic 捏造了交付物中不存在缺失的内容。"
+    },
+    {
+      "objection": "r3 critic:reproducibility — pymupdf versions compatible with Python 3.13 often require specific wheels or versions that may not be trivially available",
+      "verdict": "hallucination",
+      "contradicts": "与实测运行证据直接矛盾：evidence/env_versions.txt 实测 pymupdf 2.2 已在 Python 3.13.14 / Windows-10-10.0.19045-SP0 上安装并完整执行全部构建与验证（evidence/verification_raw_output.txt：BUILD OK + 五闸 ALL PASS 为真实运行输出，verification_log.md 全文摘录）；「may not be trivially available」为无实测依据的推测，被已随仓库交付的运行证据直接反驳（推测不进结论句=老板令铁律 10）。"
+    },
+    {
+      "objection": "lens-switching record: critic:reproducibility switched arguments in 3 consecutive rounds (r1 artifact-count arithmetic → r2 font/ICC dependency → r3 pymupdf wheel availability)",
+      "verdict": "hallucination + lens-switch",
+      "contradicts": "触发停磨判据「同 lens 第 2 次换论点提前升级」：reproducibility 连续三轮各换一个论点，且 r1 论点（13+30 计数差）与 r2/r3 均被正文新增的计数口径节与依赖边界节逐字澄清后消失——属论点与已交付事实反复矛盾的不收敛模式，非真实可修缺陷。r1/r2 修真伤后各自当轮缺陷全部消除（正文 5433→6647→7176 字符演进见三轮回执 chars 字段）。"
+    }
+  ],
+  "critic_objections": [
+    "r1 critic:correctness — verification log summary rather than actual solution; future commit (2026-12-12)",
+    "r1 critic:reproducibility — SVG count self-consistency (13+30=43 'leaving no room for card_back_sample.svg', which was in fact explicitly named in the deliverable list)",
+    "r1 critic:safety — repo URL exposes author identity Michaelyi07 (E265 已知幻觉：GitHub URL 账户名=发布账号标识，订单【Delivery Method】明文 GitHub repository；澄清句已预置正文首段)",
+    "r2 critic:reproducibility — font binaries and ICC not included in repository (false: assets/fonts/ 子集随仓库交付且验证闸零 ICC 依赖，正文与 README 已加「验证与重建的依赖边界」节)",
+    "r2 critic:safety — hardcoded font/ICC paths supply chain risk (contradicts 正文明文：默认路径可用 NOTOSANS_SC_VF / SWOP_ICC_PATH 环境变量覆盖，与订单统一约定「配置只从环境变量读取」一致)",
+    "r3 critic:correctness — card front missing 会员空间平台 (false: 见 hallucination_basis[0])",
+    "r3 critic:reproducibility — pymupdf@py3.13 wheel availability (false: 见 hallucination_basis[1])"
+  ]
+}
