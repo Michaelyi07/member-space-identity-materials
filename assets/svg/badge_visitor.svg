@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60.0mm" height="91.5mm" viewBox="-3.0 -3.0 60.0 91.5" font-family="Noto Sans SC">
+<rect x="-3.0" y="-3.0" width="60.0" height="91.5" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<rect x="-3.0" y="-3.0" width="60.0" height="18" rx="0.0" fill="#E8DCC8" stroke="none" stroke-width="0.0"/>
+<text x="27.0" y="9.550" font-size="4.939" font-weight="700" fill="#1F2A44" text-anchor="middle">访客</text>
+<text x="27.0" y="27.182" font-size="3.881" font-weight="700" fill="#1F2A44" text-anchor="middle">会员空间平台</text>
+<rect x="14" y="36" width="26" height="30" rx="1.0" fill="#F4EEE4" stroke="#1F2A44" stroke-width="0.4" stroke-dasharray="3,2"/>
+<text x="27.0" y="50.025" font-size="2.469" font-weight="400" fill="#C7CAD0" text-anchor="middle">照片占位</text>
+<text x="27.0" y="75.182" font-size="3.881" font-weight="500" fill="#1F2A44" text-anchor="middle">示例科技有限公司</text>
+<rect x="-3.0" y="78.5" width="60.0" height="10" rx="0.0" fill="#F4EEE4" stroke="none" stroke-width="0.0"/>
+<text x="27.0" y="83.180" font-size="2.293" font-weight="400" fill="#1F2A44" text-anchor="middle">会员空间平台 · 胸卡</text>
+</svg>

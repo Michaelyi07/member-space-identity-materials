@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89.5mm" height="58.0mm" viewBox="-2.0 -2.0 89.5 58.0" font-family="Noto Sans SC">
+<rect x="-2.0" y="-2.0" width="89.5" height="58.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<rect x="-2.0" y="-2.0" width="89.5" height="18" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<rect x="-2.0" y="16.8" width="89.5" height="1.2" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="6" y="7.782" font-size="3.881" font-weight="500" fill="#FFFFFF" text-anchor="start">会员空间平台</text>
+<text x="79.5" y="7.025" font-size="2.469" font-weight="400" fill="#E8DCC8" text-anchor="end">会员卡 / 门禁卡</text>
+<rect x="59.5" y="21.0" width="20" height="8.5" rx="1.2" fill="#E4572E" stroke="none" stroke-width="0"/>
+<rect x="60.8" y="23.15" width="4.2" height="4.2" rx="0.756" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<text x="66.1" y="25.370" font-size="2.646" font-weight="500" fill="#FFFFFF" text-anchor="start">尊享会员</text>
+<text x="6" y="28.128" font-size="5.644" font-weight="700" fill="#1F2A44" text-anchor="start">示例科技有限公司</text>
+<text x="6" y="35.880" font-size="2.293" font-weight="400" fill="#C7CAD0" text-anchor="start">MEMBER IDENTITY CARD</text>
+<text x="6" y="46.959" font-size="2.999" font-weight="500" fill="#2B2B2B" text-anchor="start">有效期至 2027-12-31</text>
+<line x1="6" y1="49.8" x2="79.5" y2="49.8" stroke="#C7CAD0" stroke-width="0.3"/>
+</svg>

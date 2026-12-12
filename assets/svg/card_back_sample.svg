@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89.5mm" height="58.0mm" viewBox="-2.0 -2.0 89.5 58.0" font-family="Noto Sans SC">
+<rect x="-2.0" y="-2.0" width="89.5" height="58.0" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<rect x="-2.0" y="-2.0" width="89.5" height="14" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<text x="6" y="5.659" font-size="2.999" font-weight="500" fill="#FFFFFF" text-anchor="start">会员空间平台</text>
+<text x="79.5" y="5.225" font-size="2.469" font-weight="400" fill="#E8DCC8" text-anchor="end">背面</text>
+<text x="6" y="10.191" font-size="1.940" font-weight="400" fill="#E8DCC8" text-anchor="start">本模板全部内容为虚构示例，不含任何真实企业或个人信息</text>
+<text x="6" y="23.314" font-size="2.822" font-weight="400" fill="#2B2B2B" text-anchor="start">使用说明一：仅限会员企业本人使用。</text>
+<text x="6" y="28.514" font-size="2.822" font-weight="400" fill="#2B2B2B" text-anchor="start">使用说明二：入场请出示本卡。</text>
+<text x="6" y="33.714" font-size="2.822" font-weight="400" fill="#2B2B2B" text-anchor="start">使用说明三：权限以会员等级为准。</text>
+<text x="6" y="38.914" font-size="2.822" font-weight="400" fill="#2B2B2B" text-anchor="start">使用说明四：遗失请至前台挂失补办。</text>
+<text x="6" y="44.114" font-size="2.822" font-weight="400" fill="#2B2B2B" text-anchor="start">使用说明五：到期请及时办理续期。</text>
+<rect x="59.5" y="21.0" width="20" height="20" fill="none" stroke="#1F2A44" stroke-width="0.6" stroke-dasharray="3,2"/>
+<rect x="61.0" y="22.5" width="6" height="6" fill="none" stroke="#C7CAD0" stroke-width="0.5"/>
+<rect x="72.0" y="22.5" width="6" height="6" fill="none" stroke="#C7CAD0" stroke-width="0.5"/>
+<rect x="61.0" y="33.5" width="6" height="6" fill="none" stroke="#C7CAD0" stroke-width="0.5"/>
+<text x="69.5" y="32.5" font-size="7" font-weight="500" fill="#C7CAD0" text-anchor="middle">二维码占位</text>
+<text x="42.75" y="49.525" font-size="2.469" font-weight="500" fill="#E4572E" text-anchor="middle">扫码进入会员门户（二维码占位）</text>
+</svg>
