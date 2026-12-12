@@ -44,6 +44,13 @@ python -m venv <venv> && <venv>/Scripts/python -m pip install reportlab pymupdf 
 
 预期终态：步骤 2 输出 `BUILD OK`；步骤 3 逐闸 `[PASS]` 且终行 `ALL PASS`（原始输出见 `docs/verification_log.md`）；步骤 4 退出码 0。
 
+## Verification vs rebuild — 依赖边界
+
+- **验收验证完全离线可跑**：verify_gates.py 与 check_manifest.py 只读仓库内文件（字体已随仓库交付于 `assets/fonts/`，闸口直接读取已交付的印刷 PDF/SVG），零 ICC 依赖、零系统字体依赖、零网络调用。
+- **仅重新生成印刷 PDF**（build_all.py 步骤 2 的 OutputIntent 后处理）需要一个 CMYK ICC：环境变量 `SWOP_ICC_PATH` 提供路径（默认指向 Windows 系统 ICC；非 Windows 指向本机任一 GTS_PDFX 兼容 profile）。
+- **仅重新裁剪字体子集**（fonts_build.py）需要 Noto Sans SC 可变字体：环境变量 `NOTOSANS_SC_VF`。
+- 字体与 ICC 默认路径均为可被环境变量覆盖的缺省值（配置自环境变量读取，与本项目统一技术约定一致）。
+
 ## 字体许可
 
 Noto Sans SC，SIL Open Font License 1.1（可商用）；仓库内仅含按交付文案字符集子集化的三个字重（各 ~161KB），OFL 允许再分发。
