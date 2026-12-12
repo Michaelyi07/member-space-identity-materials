@@ -6,6 +6,7 @@
 """
 from __future__ import annotations
 
+import os
 import string
 import sys
 from pathlib import Path
@@ -19,7 +20,7 @@ from fontTools import varLib
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
-VF_SRC = Path("C:/Windows/Fonts/NotoSansSC-VF.ttf")
+VF_SRC = Path(os.environ.get("NOTOSANS_SC_VF", "C:/Windows/Fonts/NotoSansSC-VF.ttf"))
 OUT_DIR = ROOT / "assets" / "fonts"
 WEIGHTS = [400, 500, 700]
 

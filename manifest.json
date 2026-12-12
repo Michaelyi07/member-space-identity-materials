@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:58:28+00:00",
+ "generated_at": "2026-12-12T02:09:36+00:00",
  "file_count": 126,
  "files": [
   {
@@ -9,18 +9,18 @@
   },
   {
    "path": "assets/fonts/NotoSansSC-400.ttf",
-   "bytes": 212028,
-   "sha256": "56adaeac04558f665bcc62eb81a9364e0ded3d92e07e0f50ea5c74a5fae11bb5"
+   "bytes": 215380,
+   "sha256": "9075599e8ad14612d331e042f702adc18940e94f856570490a227aeb5f7c7bf2"
   },
   {
    "path": "assets/fonts/NotoSansSC-500.ttf",
-   "bytes": 212028,
-   "sha256": "073b39d3adfad7d0cf3e06e006ff97794e8e65b29a1e1d0fa012f423eb416092"
+   "bytes": 215380,
+   "sha256": "eea71a2df61933099acc8554b5e2b0355d6581fe505c7d7b16c8e4b0e8608aa3"
   },
   {
    "path": "assets/fonts/NotoSansSC-700.ttf",
-   "bytes": 212028,
-   "sha256": "36671fb15763d272a843de29cdd80bfc868f02d9d15b85087fcf124281d0f58b"
+   "bytes": 215380,
+   "sha256": "3c6f984929acc7cb94f3c50efc872b8a3fe4febed81689d2a4c5143a1e117c22"
   },
   {
    "path": "assets/prepress/badge_print_p01_300dpi.png",
@@ -240,132 +240,132 @@
   {
    "path": "assets/print/badge_print.pdf",
    "bytes": 244733,
-   "sha256": "09b15f32fad77a3797228fa01eb39f660f87db1ade4ac59432f58a92d9f2bc9d"
+   "sha256": "52099e8cf974fb828ab454389c13e63b6689237ebb1396dd783342b919faa73c"
   },
   {
    "path": "assets/print/batch/C01_nameplate_print.pdf",
-   "bytes": 191298,
-   "sha256": "734837e66eb4f3566a272427509fa578f45ddfbbf7ad58c52276f59abee869a0"
+   "bytes": 191297,
+   "sha256": "ac7e0d591f61a00108a874c56e23eb5961fa29f6f786a71318c072b1969f2062"
   },
   {
    "path": "assets/print/batch/C01_plaque_print.pdf",
    "bytes": 172764,
-   "sha256": "48af816de379246cc33a23469a9e63947d3af0c6c87b6a72ddc727e2ad76e1fb"
+   "sha256": "0d20c7aff338de4669d1d12639c933229b2496ca1d29377e1684b058a2fb1096"
   },
   {
    "path": "assets/print/batch/C02_nameplate_print.pdf",
    "bytes": 195024,
-   "sha256": "b75a61269477640f7bd0e9ccdfcdc700d94c113964559adf6a63c67bbfd2b1d8"
+   "sha256": "fd310b31284447c6066f5b084e94c02fb3cd2435c2a1711ee5787ec8c49f9d5a"
   },
   {
    "path": "assets/print/batch/C02_plaque_print.pdf",
    "bytes": 174349,
-   "sha256": "dafa41f46469efb9164de29ae0b8cc2c7d5a6246deba42269f1c0f39a9b0f544"
+   "sha256": "32d5e0e235aebf9f6e31ca94f8c34db4559e9c4bbe72266e04108fc8b0dfa1da"
   },
   {
    "path": "assets/print/batch/C03_nameplate_print.pdf",
    "bytes": 199456,
-   "sha256": "d2772e24fe8e76a755b98a2d01307237461ebe5c5d89e84ecc475c416fc08d96"
+   "sha256": "c93fb21dbc72958e16613e315f4d25955f43e214727a2b7101a22d9ed4ba373b"
   },
   {
    "path": "assets/print/batch/C03_plaque_print.pdf",
    "bytes": 176274,
-   "sha256": "b55f96c5294e9ceee2616b6e42896c559537cfcb02d257d0da5f3dbb7560d3a6"
+   "sha256": "3024f9b86eec739ead1cc1ea306b86519bb011167b443f21113277b87a0fe23e"
   },
   {
    "path": "assets/print/batch/C04_nameplate_print.pdf",
    "bytes": 202255,
-   "sha256": "3ec98e9e4993cba3cfcc42b8a12b33e8c21e0606137aedf27a49afa6af0b5212"
+   "sha256": "70eecf597cb61a032385ae8264daa1a51b1580db0cd3eb274b3f0096c21d07e2"
   },
   {
    "path": "assets/print/batch/C04_plaque_print.pdf",
    "bytes": 177432,
-   "sha256": "b9ed01fcd93732ead618e9d09d7921f9bb2e40825ceec6273a7817719dfc546c"
+   "sha256": "8c52f3a4c5c94c937794df2c58417278c4caf000ebb146adc9cf7df1486e5a97"
   },
   {
    "path": "assets/print/batch/C05_nameplate_print.pdf",
    "bytes": 204054,
-   "sha256": "56670e2e8523cb64a5a14219170c96a8714f4a62210885536206a7687a798806"
+   "sha256": "93ba4a8fd3f8f8d6feb48753565b9f5e65a16f67704ae7a6e41ac9f5fe40ed98"
   },
   {
    "path": "assets/print/batch/C05_plaque_print.pdf",
    "bytes": 178177,
-   "sha256": "763eb57cd25ec0b431d4b70262bd1e8dbe68db59ebb45ba9eca1311dac0da67b"
+   "sha256": "8ec93748157d032fceb38d07875131fa319a63444e958699faa0344c2bba80d9"
   },
   {
    "path": "assets/print/batch/C06_nameplate_print.pdf",
    "bytes": 203828,
-   "sha256": "2d89a54a3b39e738f77143415d302d394b92e6012db7953b51465af9e9228ea9"
+   "sha256": "bda440e3738cce6a315962233c00d5ceddd40bd99621a9906e7ad9516d9b3d62"
   },
   {
    "path": "assets/print/batch/C06_plaque_print.pdf",
    "bytes": 178144,
-   "sha256": "b865e1ac98856372800e564e9bdac5b3fccf37ed80740fa94c2ac08a34ab2c6e"
+   "sha256": "9ba27e9d108dedb9be8557577d3df7441fca9ffe507182423e289a7c7ad2bcc4"
   },
   {
    "path": "assets/print/batch/C07_nameplate_print.pdf",
    "bytes": 203232,
-   "sha256": "cd77010eb6051441ac24b7754a51dbb35f61f8a2a57631d9551fe174abdfc8ba"
+   "sha256": "3b14c4c08b01681c727987592f0e9ea5cd70dbf2cc25287c4eafeb1627989fff"
   },
   {
    "path": "assets/print/batch/C07_plaque_print.pdf",
    "bytes": 177872,
-   "sha256": "b7509c5d48bec3fbdcae4db581c3bd76d0c96b2d3567bfcf9e3b75d2818e4541"
+   "sha256": "bc774e9e2d013097f96a572b26f5db33eb90c1695f47d97a746d81247d6599ff"
   },
   {
    "path": "assets/print/batch/C08_nameplate_print.pdf",
    "bytes": 201952,
-   "sha256": "8b6252b725e0aee90c95e503354d03b8e846ed5a26d1210d5444bc7e62e71959"
+   "sha256": "c217194d7a6d9843c9068a59e1d4c9774693c20e7670238d392cbc0be2722ea1"
   },
   {
    "path": "assets/print/batch/C08_plaque_print.pdf",
    "bytes": 177384,
-   "sha256": "3c6725f4b53890a47a044e76ab4e69820bf127e407914b7bd77acb62de18fd51"
+   "sha256": "f8d661a1de77d0006fb25addf645257ab3c059999317192fb7919ab8afda4a18"
   },
   {
    "path": "assets/print/batch/C09_nameplate_print.pdf",
    "bytes": 210801,
-   "sha256": "f9efadbc781ca5bd18080b5738098e91b867ef4dc828017f6faa1739d3116e81"
+   "sha256": "8ce1130ec7cd146a8b6cbd52264a33d415d39745174b7e79f553253472231133"
   },
   {
    "path": "assets/print/batch/C09_plaque_print.pdf",
    "bytes": 181082,
-   "sha256": "d4b4cc9d637ef9b758694ab5b64faf7c4ad99e79273f71e1eb45a01faf2be664"
+   "sha256": "201490895e5d72de17419050a2c6e06b3b26524535c1127a3cc6480c423f7627"
   },
   {
    "path": "assets/print/batch/C10_nameplate_print.pdf",
    "bytes": 233860,
-   "sha256": "c5b02523c62b80e7011ba453c06296435b69cda7ce55dd7fb2340edab8557f17"
+   "sha256": "2e45b840021691fea745b42cf3967dfbf5b25f8cb63ff8d630a115eb2159c1aa"
   },
   {
    "path": "assets/print/batch/C10_plaque_print.pdf",
    "bytes": 191067,
-   "sha256": "e445e700064aa6c93d38c97836aa57ef57802f4c4c6398668206782896f2bd97"
+   "sha256": "a8905da469ee825c262907dab9f6dbfcdfd4f7029c82e9e9348d5ad76e951350"
   },
   {
    "path": "assets/print/card_back_print.pdf",
    "bytes": 389405,
-   "sha256": "f41a17540b4d99b8ac37e062d4a6c9327e0d0f31778ebb7f966b7a68a0faf473"
+   "sha256": "2931143e6440ed59729132e7d6a3c51a00f40a6c2549f5631df7824abc5a6e53"
   },
   {
    "path": "assets/print/card_front_print.pdf",
    "bytes": 306957,
-   "sha256": "bc32732bf577ed62dd5276273fabf81d24913fce26dfb077f73e88fdce61fadb"
+   "sha256": "7381836b5929d5b840f8f50995a942a299b3fec0288ac07b4af5254fc8e29d01"
   },
   {
    "path": "assets/print/lanyard_print.pdf",
    "bytes": 245418,
-   "sha256": "962ea0a3bb21726689349d20c3e51808f57c340984b0cc628f1f2f60e62d339f"
+   "sha256": "f6c258cc81ab1db41d1830ab722fb8357f42cef29fd127017cde062304c1cd52"
   },
   {
    "path": "assets/print/nameplate_print.pdf",
    "bytes": 202311,
-   "sha256": "58631ed9cac8826764ff8d7f195293e12487808f1347b9f5bb555d109a77afc4"
+   "sha256": "1d13389bdf257cb4f995fd88cc21e05f3aaf212719954540e168057c7b96a14a"
   },
   {
    "path": "assets/print/plaque_print.pdf",
    "bytes": 177728,
-   "sha256": "439139d49f718192a098e93196eda724fb67a1a09789d1efa0cb80d3730fda26"
+   "sha256": "8c7fde6a01b9f0c03957b2885c99fa5764f6aade0c0cb64709c817a04ebea6cc"
   },
   {
    "path": "assets/svg/badge_member.svg",
@@ -589,8 +589,8 @@
   },
   {
    "path": "docs/spec_sheet.md",
-   "bytes": 4257,
-   "sha256": "2501d0a54ce9c977c91e1e79b3a4b52c09b0ff4de9c9f6a2f190e5785ec846c8"
+   "bytes": 4545,
+   "sha256": "cfb5fd6ce0a24edf63065cf448450294ff92cc907d046b521f3e019676120571"
   },
   {
    "path": "docs/verification_log.md",
@@ -599,18 +599,18 @@
   },
   {
    "path": "README.md",
-   "bytes": 4226,
-   "sha256": "73e2d43f623952a4668daeefa23cff18c3befb4fdbb44bf1e8977dd3d75601be"
+   "bytes": 4757,
+   "sha256": "842be5d405b5719ac7ec0ee6abea101f0a41f3866b1cee964bc7a93c504f30f9"
   },
   {
    "path": "tools/_charset.txt",
-   "bytes": 1548,
-   "sha256": "c5453d080161c2afe5f201cb57265e622dbcea21ef0c5360fdee3e83433c9769"
+   "bytes": 1566,
+   "sha256": "7b646ec28a556919a4aa6301cd5710cfcb39da92031230b7609b4c385f623bf4"
   },
   {
    "path": "tools/build_all.py",
-   "bytes": 29706,
-   "sha256": "a3df2245048dbc0363ee360272ca1134b7737b00d9f75e931a92193aae0909d3"
+   "bytes": 31072,
+   "sha256": "0b719a3ae2d07649c962c093af9a49c70db811524c448e2015456c3834fb962d"
   },
   {
    "path": "tools/check_manifest.py",
@@ -624,8 +624,8 @@
   },
   {
    "path": "tools/fonts_build.py",
-   "bytes": 3489,
-   "sha256": "c7bd30eb663334156b574827b44c0eb6bbf56bf9c8d17ac1b813c7bd69764d64"
+   "bytes": 3533,
+   "sha256": "65c0f542b7bb6f8039d9423acc7dc2184010b22e625c3a2cf48af6f48a46c993"
   },
   {
    "path": "tools/verify_gates.py",

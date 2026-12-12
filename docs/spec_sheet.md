@@ -38,7 +38,7 @@
 ## 五、变量字段与批量生成
 
 变量字段：企业名称（2–20 字自适应收缩字号，越界拒绝）、会员等级、有效期、logo 占位、二维码占位。
-批量数据源：`assets/variables/companies.csv`（10 行全虚构企业，含 2 字/10 字/20 字样例各一）。
+批量数据源：`assets/variables/companies.csv`（10 行全虚构企业，含 2 字/10 字/20 字样例各一）——批量渲染真读此表（`tools/build_all.py` 的 `load_companies()`，逐行校验 char_count 与企业名一致、tier 属于等级集合、valid_until 日期格式），企业名驱动桌牌/铭牌渲染，tier/valid_until 字段随表校验，供卡面同名变量同表补录。
 批量产物：`assets/print/batch/` 下 10 份桌牌（各面A/面B 两页）+ 10 份铭牌 = 20 个印刷文件；SVG 逐页对应于 `assets/svg/batch/`。
 
 ## 六、拼装与使用说明

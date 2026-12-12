@@ -1,16 +1,19 @@
 # -*- coding: utf-8 -*-
 """build_all.py — 会员身份标识物料 全量构建：SVG 矢量源 + 印刷 PDF(CMYK/出血) + 300dpi 印前截图。
 
-架构（复用 2715 双发射模式，单一元素模型 → SVG / PDF 两个发射器）：
+架构（内容模型 → SVG / PDF 双发射，母版与 PDF 同源）：
 - 布局坐标以 TrimBox 原点为基准（元素允许 -bleed..W+bleed 做出血延伸）；
 - 印刷 PDF 文字用 fontTools 字形轮廓真转曲（ReportLab 贝塞尔路径）→ PDF 内零字体资源；
 - TrimBox=成品尺寸、MediaBox=BleedBox=成品+出血（卡 2mm / 其余 3mm，断言锚声明值见 verify_gates）。
+- 批量渲染以 assets/variables/companies.csv 为数据源（读表驱动，见 load_companies）。
 
 运行环境：独立 venv（reportlab + pymupdf + PIL + fonttools），见 README reproduction 步骤。
 """
 from __future__ import annotations
 
 import html
+import os
+import re
 import sys
 from pathlib import Path
 
@@ -457,7 +460,8 @@ def postprocess(path, trim_w, trim_h, bleed_mm):
         w, h = page.rect.width, page.rect.height
         doc.xref_set_key(page.xref, "TrimBox", f"[{b:.2f} {b:.2f} {w - b:.2f} {h - b:.2f}]")
         doc.xref_set_key(page.xref, "BleedBox", f"[0 0 {w:.2f} {h:.2f}]")
-    icc = Path("C:/Windows/System32/spool/drivers/color/RSWOP.icm").read_bytes()
+    icc = Path(os.environ.get("SWOP_ICC_PATH",
+                              "C:/Windows/System32/spool/drivers/color/RSWOP.icm")).read_bytes()
     x = doc.get_new_xref()
     doc.update_object(x, "<< /N 4 >>")
     doc.update_stream(x, icc)
@@ -506,6 +510,27 @@ def register_jobs():
     _reg("plaque_print.pdf", [("plaque_template", plaque_elements())],
          C.PLAQUE_W, C.PLAQUE_H, C.OTHER_BLEED)
 
+def load_companies():
+    """批量数据源 = companies.csv（读表驱动）。逐行校验：id/name 非空、char_count 一致、
+    tier ∈ 等级名集合、valid_until 形如 YYYY-MM-DD。返回 [(cid, name, tier, valid_until)]。"""
+    import csv as _csv
+    path = ROOT / "assets" / "variables" / "companies.csv"
+    tier_names = {t["name"] for t in C.TIERS}
+    out = []
+    with open(path, encoding="utf-8", newline="") as fh:
+        for row in _csv.DictReader(fh):
+            cid, name = row["company_id"].strip(), row["company_name"].strip()
+            tier, vu = row["tier"].strip(), row["valid_until"].strip()
+            cc = int(row["char_count"])
+            assert cid and name and tier and vu, f"csv row incomplete: {row}"
+            assert cc == len(name), f"char_count mismatch: {cid} {name!r}"
+            validate_name(name)
+            assert tier in tier_names, f"unknown tier {tier!r} in {cid}"
+            assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", vu), f"bad date {vu!r} in {cid}"
+            out.append((cid, name, tier, vu))
+    assert len(out) == 10, f"expected 10 companies, got {len(out)}"
+    return out
+
 def main():
     svg_dir = ROOT / "assets" / "svg"
     prn_dir = ROOT / "assets" / "print"
@@ -538,8 +563,8 @@ def main():
             tmp_files[0].replace(prn_dir / name)
         postprocess(prn_dir / name, w, h, bleed)
 
-    # --- 批量：10 家虚构公司 → 桌牌（2 面）+ 铭牌（各 1 文件）
-    for cid, name, _tier, _vu in C.COMPANIES:
+    # --- 批量：读 companies.csv → 10 家虚构公司 → 桌牌（2 面）+ 铭牌（各 1 文件）
+    for cid, name, _tier, _vu in load_companies():
         validate_name(name)
         pages_np = [(f"batch/{cid}_nameplate_faceA", nameplate_elements("A", name)),
                     (f"batch/{cid}_nameplate_faceB", nameplate_elements("B", name))]

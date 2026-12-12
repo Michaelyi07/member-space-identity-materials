@@ -23,12 +23,12 @@
 
 1. **会员卡 85.5×54 mm，3 档等级颜色+图形双区分**：基础会员（米色+圆形）/ 进阶会员（藏青+三角）/ 尊享会员（橘红+方形）；正面=文字标 logo「会员空间平台」+企业名变量+等级章+有效期变量；背面=5 行占位使用说明+二维码占位。
 2. **企业名 2–20 字自适应不溢出**：`fit_name_size()` 以字库实测字距（hmtx advance）收缩字号至入盒，越界输入被 `validate_name()` 拒绝；2 字（栖云）/10 字/20 字样例均在批量输出中实存（C01/C09/C10）。
-3. **10 家虚构公司批量**：`companies.csv` → 10 桌牌（各 2 面）+ 10 铭牌印刷文件。
+3. **10 家虚构公司批量**：`companies.csv`（真读表驱动，`load_companies()` 逐行校验 char_count/tier/valid_until）→ 10 桌牌（各 2 面）+ 10 铭牌印刷文件。
 4. **出血符合规格（卡 2mm，其余 3mm）+ 材质工艺注明**：全部印刷 PDF TrimBox=成品尺寸、MediaBox=BleedBox=成品+出血（断言锚声明值）；材质与工艺见 `docs/spec_sheet.md`。
 
 ## 构建与验证（ reproduction 步骤）
 
-环境：Python 3.13.14 / Windows 10（依赖见 `evidence/env_versions.txt`；仅需 reportlab、pymupdf、pillow、fonttools）。
+环境：Python 3.13.14 / Windows 10（依赖见 `evidence/env_versions.txt`；仅需 reportlab、pymupdf、pillow、fonttools）。字体与 ICC 源可用环境变量覆盖：`NOTOSANS_SC_VF`（Noto Sans SC 可变字体路径）、`SWOP_ICC_PATH`（CMYK ICC 路径）；非 Windows 环境复现时需指向本机等价文件。
 
 ```bash
 python -m venv <venv> && <venv>/Scripts/python -m pip install reportlab pymupdf pillow fonttools
@@ -47,6 +47,10 @@ python -m venv <venv> && <venv>/Scripts/python -m pip install reportlab pymupdf 
 ## 字体许可
 
 Noto Sans SC，SIL Open Font License 1.1（可商用）；仓库内仅含按交付文案字符集子集化的三个字重（各 ~161KB），OFL 允许再分发。
+
+## 印刷 PDF 口径说明
+
+印刷 PDF 为 PDF 1.4 + GTS_PDFX OutputIntent（US Web Coated SWOP，N=4 CMYK）+ 纯 DeviceCMYK 内容流；未做完整 PDF/X-4 认证（验收标准第 4 条要求的口径为 CMYK + 出血，已逐页断言满足）。
 
 ## 目录结构
 
